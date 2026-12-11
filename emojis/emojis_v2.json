@@ -10342,14 +10342,14 @@
         {
           "name": "Animate dead",
           "id": "animatedead",
-          "emoji_id": "856635090453135382",
+          "emoji_id": "1580580760421933156",
           "emoji_server": "9",
           "preset_type": "aspect"
         },
         {
           "name": "Asphyxiate",
           "id": "asphyx",
-          "emoji_id": "535533833072672778",
+          "emoji_id": "1580580742755258448",
           "emoji_server": "18"
         },
         {
@@ -10397,7 +10397,7 @@
         {
           "name": "Borrowed power",
           "id": "borrowedpower",
-          "emoji_id": "657248051190300682",
+          "emoji_id": "1580593064249008189",
           "emoji_server": "2"
         },
         {
@@ -10493,13 +10493,13 @@
           "id_aliases": [
             "deepimpact"
           ],
-          "emoji_id": "535533833139912724",
+          "emoji_id": "1580580486135414854",
           "emoji_server": "18"
         },
         {
           "name": "Deep impact flank",
           "id": "deepimpactflank",
-          "emoji_id": "867678153611018261",
+          "emoji_id": "1580580462131159163",
           "emoji_server": "26",
           "image": "WZXtxyBprQ.png"
         },
@@ -10515,7 +10515,7 @@
         {
           "name": "Disruption shield",
           "id": "disrupt",
-          "emoji_id": "535614336207552523",
+          "emoji_id": "1580580571846021212",
           "emoji_server": "17"
         },
         {
@@ -10552,7 +10552,7 @@
           "id_aliases": [
             "exsang"
           ],
-          "emoji_id": "856635090745950258",
+          "emoji_id": "1580580536571658311",
           "emoji_server": "9",
           "preset_type": "spell"
         },
@@ -10593,7 +10593,7 @@
             "gsun",
             "greatersunshine"
           ],
-          "emoji_id": "994644352871714836",
+          "emoji_id": "1580580501968785510",
           "emoji_server": "31"
         },
         {
@@ -10649,7 +10649,7 @@
         {
           "name": "Incite fear",
           "id": "incitefear",
-          "emoji_id": "856635090783567902",
+          "emoji_id": "1580580447438635172",
           "emoji_server": "9",
           "preset_type": "spell"
         },
@@ -10668,7 +10668,7 @@
         {
           "name": "Magic",
           "id": "magic",
-          "emoji_id": "689504724159823906",
+          "emoji_id": "1580580414127480893",
           "emoji_server": "20"
         },
         {
@@ -10841,7 +10841,7 @@
         {
           "name": "Omnipower",
           "id": "omni",
-          "emoji_id": "535533809664262179",
+          "emoji_id": "1580580394049474570",
           "emoji_server": "18"
         },
         {
@@ -10850,14 +10850,14 @@
           "id_aliases": [
             "igneousomnipower"
           ],
-          "emoji_id": "1179505745654448208",
+          "emoji_id": "1580580394049474570",
           "emoji_server": "6",
           "image": "dmbWhGZAOE.png"
         },
         {
           "name": "Penance (aspect)",
           "id": "penanceaspect",
-          "emoji_id": "1494069332584693810",
+          "emoji_id": "1580580352953684119",
           "emoji_server": "43",
           "preset_type": "aspect"
         },
@@ -10940,7 +10940,7 @@
         {
           "name": "Sanguine Offering",
           "id": "sanguineoffering",
-          "emoji_id": "1554517864621539419",
+          "emoji_id": "1580580326097555596",
           "emoji_server": "47"
         },
         {
@@ -10968,7 +10968,7 @@
           "id_aliases": [
             "sc"
           ],
-          "emoji_id": "856635090641879050",
+          "emoji_id": "1580580307256614952",
           "emoji_server": "9"
         },
         {
@@ -10978,7 +10978,7 @@
             "smoketends",
             "smoketend"
           ],
-          "emoji_id": "536257336130404372",
+          "emoji_id": "1580587043422216347",
           "emoji_server": "3"
         },
         {
@@ -11035,7 +11035,7 @@
         {
           "name": "Surge",
           "id": "surge",
-          "emoji_id": "535533810004262912",
+          "emoji_id": "1580580262549520454",
           "emoji_server": "18"
         },
         {
@@ -11055,7 +11055,7 @@
         {
           "name": "Surge mobile",
           "id": "surgemobile",
-          "emoji_id": "867678153798975498",
+          "emoji_id": "1580580236708552766",
           "emoji_server": "26"
         },
         {
@@ -11067,7 +11067,7 @@
         {
           "name": "Temporal Anomaly",
           "id": "temporalanomaly",
-          "emoji_id": "1357545000577011782",
+          "emoji_id": "1580580213035765965",
           "emoji_server": "42",
           "preset_type": "aspect"
         },
@@ -11077,7 +11077,7 @@
           "id_aliases": [
             "nami"
           ],
-          "emoji_id": "535533809995874304",
+          "emoji_id": "1580579955148853361",
           "emoji_server": "18"
         },
         {
@@ -11086,14 +11086,14 @@
           "id_aliases": [
             "namiincite"
           ],
-          "emoji_id": "958989794757730307",
+          "emoji_id": "1580579908688678922",
           "emoji_server": "30",
           "image": "7FgAlOHiua.png"
         },
         {
           "name": "Vampyrism (aspect)",
           "id": "vampyrismaspect",
-          "emoji_id": "1494069423047442573",
+          "emoji_id": "1580579889218850927",
           "emoji_server": "43",
           "preset_type": "aspect"
         },
@@ -11138,7 +11138,7 @@
           "id_aliases": [
             "wildmagic"
           ],
-          "emoji_id": "535533809978966037",
+          "emoji_id": "1580578903334850681",
           "emoji_server": "18"
         },
         {
